@@ -22,7 +22,7 @@ async function getSnippets(params: {
         }, {} as Record<string, string>)
     ).toString();
 
-    const res = await fetch(`http://localhost:3000/api/snippets?${query}`, {
+    const res = await fetch(`/api/snippets?${query}`, {
         cache: "no-store",
     });
 
