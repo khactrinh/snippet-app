@@ -22,7 +22,7 @@ async function getSnippets(params: {
         }, {} as Record<string, string>)
     ).toString();
 
-    const res = await fetch(`/api/snippets?${query}`, {
+    const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/snippets?${query}`, {
         cache: "no-store",
     });
 
